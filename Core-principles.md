@@ -6,10 +6,14 @@ Do not code in secret! Discussing design will likely prevent integration errors,
 
 ## **We build it if we NEED it**
 
-Excited James: "Point light shadows! Now, how cool would that be to have?!?!"
-Sensible Carl: "Cool indeed. Is the feature part of the requirements?"
-Excited James: "Ehm....no"
-Sensible Carl: "Great. That's a stretch goal"
+Excited James: "Point light shadows! Now, how cool would that be to have?!?!"<br/>
+Sensible Carl: "Cool indeed. Is the feature part of the requirements?"<br/>
+Excited James: "Ehm....no"<br/>
+Sensible Carl: "Great. That's a stretch goal"<br/>
 
 Learn from Excited James: focus on what is required to be delivered. If time allows, stretch goals can be developed as bonus stuff.
  
+## **Code and design come first**
+
+An extension of the previous principle: reduce time spent doing 3D modelling and focus on getting the project going. Use external free assets when possible and keep it simple! 
+
