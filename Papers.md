@@ -11,3 +11,9 @@ https://www.mitpressjournals.org/doi/pdfplus/10.1162/pres.1997.6.4.355
 https://books.google.com.au/books?hl=en&lr=&id=QEpnDAAAQBAJ&oi=fnd&pg=PR11&dq=virtual+environments&ots=fCJMPEwhp5&sig=D3WDM9TOlhMq6-WTm3kfhWWKUrU#v=onepage&q=virtual%20environments&f=false
 
 http://nil.cs.uno.edu/publications/papers/witmer1998measuring.pdf
+
+
+Virtualization
+https://pdfs.semanticscholar.org/e0e8/282e52456e88fefc087dd5bca7bc5278e6fa.pdf
+Augmented vs virtual
+https://pdfs.semanticscholar.org/7dda/32ae482e926941c872990840d654f9e761ba.pdf
