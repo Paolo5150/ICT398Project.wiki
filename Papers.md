@@ -9,3 +9,5 @@ http://www.cs.rug.nl/~roe/courses/OriInf/Bowman-Virtual-Reality
 https://www.mitpressjournals.org/doi/pdfplus/10.1162/pres.1997.6.4.355
 
 https://books.google.com.au/books?hl=en&lr=&id=QEpnDAAAQBAJ&oi=fnd&pg=PR11&dq=virtual+environments&ots=fCJMPEwhp5&sig=D3WDM9TOlhMq6-WTm3kfhWWKUrU#v=onepage&q=virtual%20environments&f=false
+
+http://nil.cs.uno.edu/publications/papers/witmer1998measuring.pdf
